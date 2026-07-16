@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Icône Café Rush</title>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#ef8a58"/>
+      <stop offset="1" stop-color="#bd4e43"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#6f2d2a" flood-opacity=".35"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="104" cy="112" r="18" fill="#f7c76b" opacity=".9"/>
+  <circle cx="412" cy="390" r="26" fill="#8fc0a9" opacity=".9"/>
+  <g fill="none" stroke="#fff3dc" stroke-linecap="round" stroke-width="24" opacity=".9">
+    <path d="M190 155c-28-30 22-43-4-78"/>
+    <path d="M265 151c-29-34 25-48-2-88"/>
+    <path d="M339 155c-25-31 24-42 3-75"/>
+  </g>
+  <g filter="url(#shadow)">
+    <path d="M127 189h256v109c0 82-55 132-128 132s-128-50-128-132V189Z" fill="#fff7e8"/>
+    <path d="M374 225h32c53 0 65 91 12 122-21 13-50 11-70 2" fill="none" stroke="#fff7e8" stroke-width="36" stroke-linecap="round"/>
+    <path d="M155 221h200v67c0 8-7 15-15 15H170c-8 0-15-7-15-15v-67Z" fill="#70423b"/>
+    <path d="M178 240c46 21 113 22 154 0v32c-43 19-111 19-154 0v-32Z" fill="#9a5a48"/>
+    <path d="M177 357c42 37 114 38 156 0-18 37-45 51-78 51-34 0-61-15-78-51Z" fill="#f0d9b9"/>
+  </g>
+  <path d="M198 190c21-24 90-42 119 0" fill="none" stroke="#f7c76b" stroke-width="13" stroke-linecap="round"/>
+</svg>

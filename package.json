@@ -1,0 +1,11 @@
+{
+  "name": "cafe-rush",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Jeu mobile PWA de gestion de café, sans audio.",
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "test": "npm run check && node scripts/engine-test.mjs"
+  }
+}

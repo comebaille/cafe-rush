@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#cf654b">
+    <meta name="description" content="Café Rush, un jeu de gestion de café tactile et installable sur mobile.">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Café Rush">
+    <meta name="format-detection" content="telephone=no">
+    <title>Café Rush — Jeu mobile</title>
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="icon" href="./assets/app-icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="./assets/icons/apple-touch-icon.png">
+    <link rel="preload" href="./assets/characters/maya.png" as="image">
+    <link rel="preload" href="./assets/characters/rob.png" as="image">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <div id="app-shell">
+      <div id="screen-root"></div>
+      <div id="modal-root"></div>
+      <div id="toast-root" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+      <noscript>
+        <div class="noscript-card">Café Rush a besoin de JavaScript pour lancer le service.</div>
+      </noscript>
+    </div>
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
